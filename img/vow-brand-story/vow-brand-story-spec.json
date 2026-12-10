@@ -1,0 +1,123 @@
+{
+ "name": "VOW Brand Story Clearly Yours",
+ "background": {
+  "desktop": {
+   "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%20Refillable%20Bottles%20Glass%20Dropper%20Spray%20Pump%20Roll%20On%20Brand%20Story%20Background%20Desktop.jpg",
+   "w": 1464,
+   "h": 625,
+   "alt": "SPN-ATFC VOW refillable bottles glass dropper bottle spray bottle pump bottle roll on bottle"
+  },
+  "mobile": {
+   "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%20Refillable%20Bottles%20Glass%20Dropper%20Spray%20Pump%20Roll%20On%20Brand%20Story%20Background%20Mobile.jpg",
+   "w": 463,
+   "h": 625,
+   "alt": "VOW empty refillable bottles for serum hair oil toner perfume glass and plastic"
+  }
+ },
+ "cards": [
+  {
+   "type": "image",
+   "image": {
+    "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%20Glass%20and%20Plastic%20Bottles%20for%20Serum%20Oil%20Toner%20Perfume%20Refill%20and%20Reuse.jpg",
+    "w": 724,
+    "h": 906,
+    "alt": "VOW glass and plastic bottles for serum oil toner perfume refill and reuse"
+   }
+  },
+  {
+   "type": "image",
+   "image": {
+    "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%20Amber%20Glass%20Pump%20Bottle%20Firm%20Seal%20Durable%20Refillable%20Serum%20Bottle.jpg",
+    "w": 724,
+    "h": 906,
+    "alt": "VOW amber glass pump bottle firm seal durable material refillable serum bottle"
+   }
+  },
+  {
+   "type": "image",
+   "image": {
+    "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%20Dropper%20Bottle%20Spray%20Bottle%20Pump%20Bottle%20Roll%20On%20Bottle%20for%20Every%20Use.jpg",
+    "w": 724,
+    "h": 906,
+    "alt": "dropper bottle for serum and hair oil spray bottle for toner pump bottle roll on bottle for attar"
+   }
+  },
+  {
+   "type": "asins",
+   "title": "Pick your bottle",
+   "items": [
+    {
+     "asin": "B0DY83WMB7",
+     "image": {
+      "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%2030%20ml%20Amber%20Glass%20Dropper%20Bottle%20Gold%20Cap.jpg",
+      "w": 332,
+      "h": 364,
+      "alt": "30 ml amber glass dropper bottle gold cap"
+     }
+    },
+    {
+     "asin": "B0FC6BGV9P",
+     "image": {
+      "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%2030%20ml%20Blue%20Glass%20Pump%20Bottle.jpg",
+      "w": 332,
+      "h": 364,
+      "alt": "30 ml blue glass pump bottle"
+     }
+    },
+    {
+     "asin": "B0F1D96LRN",
+     "image": {
+      "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%2030%20ml%20Clear%20Glass%20Dropper%20Bottle%20Silver%20Cap.jpg",
+      "w": 332,
+      "h": 364,
+      "alt": "30 ml clear glass dropper bottle silver cap"
+     }
+    },
+    {
+     "asin": "B0HJGZYFMT",
+     "image": {
+      "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%2050%20ml%20Clear%20Plastic%20Fine%20Mist%20Spray%20Bottle.jpg",
+      "w": 332,
+      "h": 364,
+      "alt": "50 ml clear plastic fine mist spray bottle"
+     }
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%20Travel%20Spray%20Bottle%20Perfume%20Refill%20Bottle%20Attar%20Empty%20Bottle%20Perfumery.jpg",
+    "w": 724,
+    "h": 906,
+    "alt": "travel spray bottle perfume refill bottle attar empty bottle for perfumery and homegrown brands"
+   }
+  },
+  {
+   "type": "image",
+   "image": {
+    "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-brand-story/VOW%20Serum%20Bottle%20with%20Dropper%20Spray%20Bottle%20for%20Toner%20Pump%20Bottle%20Roll%20On%20in%20Use.jpg",
+    "w": 724,
+    "h": 906,
+    "alt": "serum bottle with dropper spray bottle for toner lotion pump bottle roll on bottle in use"
+   }
+  },
+  {
+   "type": "qa",
+   "pairs": [
+    [
+     "What can I fill in VOW bottles?",
+     "Serum, hair oil, toner, perfume, lotion, attar and essential oils. The glass is safe for essential oils and alcohol-based perfume."
+    ],
+    [
+     "Can I refill and reuse them?",
+     "Yes. They are made to be washed, refilled and reused again and again."
+    ],
+    [
+     "Which bottle types does VOW make?",
+     "Glass dropper, spray, pump and roll-on bottles in clear, amber and blue. Also clear plastic spray and flip-cap travel bottles."
+    ]
+   ]
+  }
+ ]
+}
