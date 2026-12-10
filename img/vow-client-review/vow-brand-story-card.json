@@ -1,0 +1,25 @@
+{
+ "brand": "VOW",
+ "kind": "brand_story",
+ "title": "Brand Story - Clearly yours",
+ "title_hi": "ब्रांड स्टोरी - Clearly yours",
+ "note": "Shown on every VOW product page: glass and plastic bottles, dropper, spray, pump and roll-on.",
+ "note_hi": "हर VOW प्रोडक्ट पेज पर दिखेगी: ग्लास और प्लास्टिक बोतलें, ड्रॉपर, स्प्रे, पंप और रोल-ऑन।",
+ "mobile": [
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-phone-1.jpg",
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-phone-2.jpg",
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-phone-3.jpg",
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-phone-4.jpg",
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-phone-5.jpg",
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-phone-6.jpg",
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-phone-7.jpg",
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-phone-8.jpg"
+ ],
+ "desktop": [
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-computer-1.jpg",
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-computer-2.jpg",
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-story-review-computer-3.jpg"
+ ],
+ "state": "sent",
+ "doc_key": "076783ba-70da-4b7b-8604-1e1c808123e2"
+}
