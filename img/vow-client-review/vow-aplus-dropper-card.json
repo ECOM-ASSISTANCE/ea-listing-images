@@ -3,8 +3,8 @@
  "kind": "aplus",
  "title": "A+ page - Glass dropper bottles",
  "title_hi": "A+ पेज - ग्लास ड्रॉपर बोतलें",
- "note": "Shown on every VOW glass dropper bottle page, in this order. The brand video and the comparison chart are placeholders for now. Use the arrows to see all four feature slides.",
- "note_hi": "हर VOW ग्लास ड्रॉपर बोतल के पेज पर इसी क्रम में दिखेगा। ब्रांड वीडियो और तुलना चार्ट की जगह अभी खाली रखी गई है। चारों फ़ीचर स्लाइड देखने के लिए तीर दबाएँ।",
+ "note": "Shown on every VOW glass dropper bottle page, in this order. The brand video is a placeholder for now, and the comparison chart at the end is a sample of how Amazon will show it. Use the arrows to see all four feature slides.",
+ "note_hi": "हर VOW ग्लास ड्रॉपर बोतल के पेज पर इसी क्रम में दिखेगा। ब्रांड वीडियो की जगह अभी खाली रखी गई है, और आख़िर में तुलना चार्ट का नमूना है कि Amazon पर वह कैसा दिखेगा। चारों फ़ीचर स्लाइड देखने के लिए तीर दबाएँ।",
  "mobile": [
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-phone-01-video-slot.jpg",
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-phone-02-hero.jpg",
@@ -15,7 +15,7 @@
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-phone-07-carousel-3.jpg",
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-phone-08-carousel-4.jpg",
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-phone-09-brand.jpg",
-  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-phone-10-comparison-chart-slot.jpg"
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-phone-10-comparison-chart-preview.jpg"
  ],
  "desktop": [
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-computer-01-video-slot.jpg",
@@ -27,7 +27,7 @@
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-computer-07-carousel-3.jpg",
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-computer-08-carousel-4.jpg",
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-computer-09-brand.jpg",
-  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-computer-10-comparison-chart-slot.jpg"
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-aplus-dropper-review-computer-10-comparison-chart-preview.jpg"
  ],
  "state": "waiting",
  "id": "3cc52caecead"
