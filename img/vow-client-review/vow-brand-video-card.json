@@ -3,13 +3,14 @@
  "kind": "video",
  "title": "Brand video - VOW",
  "title_hi": "ब्रांड वीडियो - VOW",
- "note": "Your VOW brand video, 35 seconds, with voiceover and music. Press play and keep the sound on. After your approval it goes on your Amazon pages.",
- "note_hi": "आपका VOW ब्रांड वीडियो, 35 सेकंड, आवाज़ और संगीत के साथ। प्ले दबाएँ और आवाज़ चालू रखें। आपकी मंज़ूरी के बाद यह आपके Amazon पेजों पर लगाया जाएगा।",
+ "note": "Your VOW brand video, 35 seconds, with voiceover and music. Press play and keep the sound on. After your approval it goes on your Amazon pages.\n\nWhy we made the video this way\n\nWhy this video: Your A+ and Brand Story show the bottles. This video shows VOW as a brand. It is short and fast, so people watch it till the end.\n\nWhy these models: They show how the buyers really use the bottles. The glossy, beautiful look makes a buyer want to be that person.\n\nWhy this look: The dark teal comes from the brand kit. On a dark background, glass and liquid shine, so the bottle becomes the hero.\n\nWhy this voice: A calm, clear, confident voice with very few words. It makes VOW sound like a brand you can trust, not like a sale ad.\n\nWhy this music: The beat starts in the first second to catch attention, and every scene changes on the beat which creates a hook wanting people to watch more. The soft glass sound on the logo is the brand sound.\n\nThe small line \"Video created using AI\" stays on the video because the rules ask for it.",
+ "note_hi": "आपका VOW ब्रांड वीडियो, 35 सेकंड, आवाज़ और संगीत के साथ। प्ले दबाएँ और आवाज़ चालू रखें। आपकी मंज़ूरी के बाद यह आपके Amazon पेजों पर लगाया जाएगा।\n\nहमने वीडियो ऐसा क्यों बनाया\n\nयह वीडियो क्यों: आपके A+ और Brand Story में बोतलें दिखती हैं। यह वीडियो VOW को एक ब्रांड के रूप में दिखाता है। यह छोटा और तेज़ है, ताकि लोग इसे आख़िर तक देखें।\n\nये मॉडल क्यों: ये दिखाते हैं कि ख़रीदार बोतलों को असल में कैसे इस्तेमाल करते हैं। चमकदार, सुंदर लुक देखकर ख़रीदार को वैसा ही बनने का मन होता है।\n\nयह लुक क्यों: गहरा टील रंग ब्रांड किट से लिया गया है। गहरे बैकग्राउंड पर काँच और लिक्विड चमकते हैं, इसलिए बोतल ही हीरो बनती है।\n\nयह आवाज़ क्यों: शांत, साफ़ और भरोसे वाली आवाज़, बहुत कम शब्दों के साथ। इससे VOW एक भरोसेमंद ब्रांड लगता है, सेल के विज्ञापन जैसा नहीं।\n\nयह संगीत क्यों: बीट पहले ही सेकंड से शुरू होती है ताकि ध्यान खिंचे, और हर सीन बीट पर बदलता है, जिससे लोगों को आगे देखने का मन होता है। लोगो पर काँच की हल्की आवाज़ ब्रांड की पहचान वाली आवाज़ है।\n\nवीडियो पर छोटी लाइन \"Video created using AI\" इसलिए रहती है क्योंकि नियमों के अनुसार यह ज़रूरी है।",
  "mobile": [
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-video-review-film-poster-v3.jpg"
  ],
  "desktop": [
   "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-video-review-film-poster-v3.jpg"
  ],
- "state": "waiting"
+ "state": "waiting",
+ "id": "2d12dfed0ad9"
 }
