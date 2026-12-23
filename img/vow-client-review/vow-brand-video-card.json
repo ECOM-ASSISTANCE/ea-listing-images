@@ -1,0 +1,15 @@
+{
+ "brand": "VOW",
+ "kind": "video",
+ "title": "Brand video - VOW",
+ "title_hi": "ब्रांड वीडियो - VOW",
+ "note": "Your VOW brand video, 35 seconds, with voiceover and music. Press play and keep the sound on. After your approval it goes on your Amazon pages.",
+ "note_hi": "आपका VOW ब्रांड वीडियो, 35 सेकंड, आवाज़ और संगीत के साथ। प्ले दबाएँ और आवाज़ चालू रखें। आपकी मंज़ूरी के बाद यह आपके Amazon पेजों पर लगाया जाएगा।",
+ "mobile": [
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-video-review-film-poster-v3.jpg"
+ ],
+ "desktop": [
+  "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/main/img/vow-client-review/vow-brand-video-review-film-poster-v3.jpg"
+ ],
+ "state": "waiting"
+}
