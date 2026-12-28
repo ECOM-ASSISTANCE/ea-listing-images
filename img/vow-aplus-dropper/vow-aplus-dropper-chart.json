@@ -93,7 +93,8 @@
     "Amber, blue, clear",
     "Amber",
     "Amber"
-   ]
+   ],
+   "type": "input-field"
   },
   {
    "name": "Ring colours",
@@ -103,7 +104,8 @@
     "Gold, silver, black",
     "Gold, black",
     "Gold, black"
-   ]
+   ],
+   "type": "input-field"
   },
   {
    "name": "Packs of",
@@ -113,7 +115,8 @@
     "3 to 24",
     "3 to 24",
     "1 to 12"
-   ]
+   ],
+   "type": "input-field"
   },
   {
    "name": "Good for",
@@ -123,7 +126,8 @@
     "Essential oil blends",
     "Hair oils",
     "Refills, big batches"
-   ]
+   ],
+   "type": "input-field"
   }
  ]
 }
