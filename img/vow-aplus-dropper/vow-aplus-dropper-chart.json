@@ -1,0 +1,99 @@
+{
+ "type": "carousel",
+ "headline": "Find your VOW glass dropper bottle size",
+ "position": "last",
+ "products": [
+  {
+   "asin": "B0DY84G5GL",
+   "title": "10 ml",
+   "image": {
+    "url": "@VOW Glass Dropper Bottle Empty Refillable Serum Hair Oil Essential Oil Bottle Amber Blue Clear 10ml to 100ml Comparison Chart 1.jpg",
+    "w": 600,
+    "h": 675,
+    "alt": "10ml glass dropper bottle empty refillable small dropper bottle for samples and travel"
+   }
+  },
+  {
+   "asin": "B0DY859MKB",
+   "title": "15 ml",
+   "image": {
+    "url": "@VOW Glass Dropper Bottle Empty Refillable Serum Hair Oil Essential Oil Bottle Amber Blue Clear 10ml to 100ml Comparison Chart 2.jpg",
+    "w": 600,
+    "h": 675,
+    "alt": "15ml serum bottle with dropper empty clear glass dropper bottle for face oil"
+   }
+  },
+  {
+   "asin": "B0DWT4D3BP",
+   "title": "30 ml",
+   "image": {
+    "url": "@VOW Glass Dropper Bottle Empty Refillable Serum Hair Oil Essential Oil Bottle Amber Blue Clear 10ml to 100ml Comparison Chart 3.jpg",
+    "w": 600,
+    "h": 675,
+    "alt": "30ml dropper bottle for essential oil blends empty glass bottle with dropper"
+   }
+  },
+  {
+   "asin": "B0HDNWJ34V",
+   "title": "50 ml",
+   "image": {
+    "url": "@VOW Glass Dropper Bottle Empty Refillable Serum Hair Oil Essential Oil Bottle Amber Blue Clear 10ml to 100ml Comparison Chart 4.jpg",
+    "w": 600,
+    "h": 675,
+    "alt": "50ml amber glass dropper bottle oil dropper for hair empty refillable"
+   }
+  },
+  {
+   "asin": "B0HDP34B5C",
+   "title": "100 ml",
+   "image": {
+    "url": "@VOW Glass Dropper Bottle Empty Refillable Serum Hair Oil Essential Oil Bottle Amber Blue Clear 10ml to 100ml Comparison Chart 5.jpg",
+    "w": 600,
+    "h": 675,
+    "alt": "100ml amber oil dropper bottle large glass dropper bottle for refills"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "name": "Glass colours",
+   "values": [
+    "Amber, blue, clear",
+    "Amber, blue, clear",
+    "Amber, blue, clear",
+    "Amber",
+    "Amber"
+   ]
+  },
+  {
+   "name": "Ring colours",
+   "values": [
+    "Gold, silver, black",
+    "Gold, silver, black",
+    "Gold, silver, black",
+    "Gold, black",
+    "Gold, black"
+   ]
+  },
+  {
+   "name": "Packs of",
+   "values": [
+    "3 to 24",
+    "3 to 24",
+    "3 to 24",
+    "3 to 24",
+    "1 to 12"
+   ]
+  },
+  {
+   "name": "Good for",
+   "values": [
+    "Samples and travel",
+    "Serums and face oils",
+    "Essential oil blends",
+    "Hair oils",
+    "Refills and big batches"
+   ]
+  }
+ ]
+}
