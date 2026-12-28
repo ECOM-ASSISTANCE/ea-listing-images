@@ -5,7 +5,7 @@
  "products": [
   {
    "asin": "B0DY84G5GL",
-   "title": "10 ml",
+   "title": "10 ml Clear",
    "image": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/a8aaa4c108238d1d558859470e802ebd0b6ce440/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Desktop%201.jpg",
     "w": 600,
@@ -20,24 +20,24 @@
    }
   },
   {
-   "asin": "B0DY859MKB",
-   "title": "15 ml",
+   "asin": "B0DY84JDMX",
+   "title": "15 ml Blue",
    "image": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/a8aaa4c108238d1d558859470e802ebd0b6ce440/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Desktop%202.jpg",
     "w": 600,
     "h": 800,
-    "alt": "15ml serum bottle with dropper empty clear glass dropper bottle for face oil"
+    "alt": "15ml blue glass dropper bottle empty serum bottle with dropper for face oil"
    },
    "mobile": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/a8aaa4c108238d1d558859470e802ebd0b6ce440/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Phone%202.jpg",
     "w": 600,
     "h": 800,
-    "alt": "15ml serum bottle with dropper empty clear glass dropper bottle for face oil"
+    "alt": "15ml blue glass dropper bottle empty serum bottle with dropper for face oil"
    }
   },
   {
    "asin": "B0DWT4D3BP",
-   "title": "30 ml",
+   "title": "30 ml Clear",
    "image": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/a8aaa4c108238d1d558859470e802ebd0b6ce440/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Desktop%203.jpg",
     "w": 600,
@@ -53,7 +53,7 @@
   },
   {
    "asin": "B0HDNWJ34V",
-   "title": "50 ml",
+   "title": "50 ml Amber",
    "image": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/a8aaa4c108238d1d558859470e802ebd0b6ce440/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Desktop%204.jpg",
     "w": 600,
@@ -69,7 +69,7 @@
   },
   {
    "asin": "B0HDP34B5C",
-   "title": "100 ml",
+   "title": "100 ml Amber",
    "image": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/a8aaa4c108238d1d558859470e802ebd0b6ce440/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Desktop%205.jpg",
     "w": 600,
@@ -86,13 +86,57 @@
  ],
  "rows": [
   {
-   "name": "Glass colours",
+   "name": "Glass colour",
    "values": [
-    "Amber, blue, clear",
-    "Amber, blue, clear",
-    "Amber, blue, clear",
+    "Clear",
+    "Blue",
+    "Clear",
     "Amber",
     "Amber"
+   ],
+   "type": "input-field"
+  },
+  {
+   "name": "Also comes in",
+   "values": [
+    "Amber, blue",
+    "Amber, clear",
+    "Amber, blue",
+    "Amber only",
+    "Amber only"
+   ],
+   "type": "input-field"
+  },
+  {
+   "name": "Good to fill",
+   "values": [
+    "Perfume oil, samples",
+    "Serums, face oils",
+    "Essential oil blends",
+    "Hair oil, body oil",
+    "Hair oil, refills"
+   ],
+   "type": "input-field"
+  },
+  {
+   "name": "Material",
+   "values": [
+    "Thick glass",
+    "Thick glass",
+    "Thick glass",
+    "Thick glass",
+    "Thick glass"
+   ],
+   "type": "input-field"
+  },
+  {
+   "name": "Closure",
+   "values": [
+    "Glass dropper",
+    "Glass dropper",
+    "Glass dropper",
+    "Glass dropper",
+    "Glass dropper"
    ],
    "type": "input-field"
   },
@@ -115,17 +159,6 @@
     "3 to 24",
     "3 to 24",
     "1 to 12"
-   ],
-   "type": "input-field"
-  },
-  {
-   "name": "Good for",
-   "values": [
-    "Samples and travel",
-    "Serums and face oils",
-    "Essential oil blends",
-    "Hair oils",
-    "Refills, big batches"
    ],
    "type": "input-field"
   }
