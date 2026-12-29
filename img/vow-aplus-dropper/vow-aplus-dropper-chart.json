@@ -1,11 +1,11 @@
 {
- "type": "carousel",
+ "type": "scroller",
  "headline": "Find your dropper size",
  "position": "last",
  "products": [
   {
    "asin": "B0DY84G5GL",
-   "title": "10 ml Clear",
+   "title": "10 ml",
    "image": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/cf26c33be5f3fe5f73e5e491b8a6b9d12c857558/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Desktop%201.jpg",
     "w": 600,
@@ -21,7 +21,7 @@
   },
   {
    "asin": "B0DY84JDMX",
-   "title": "15 ml Blue",
+   "title": "15 ml",
    "image": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/cf26c33be5f3fe5f73e5e491b8a6b9d12c857558/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Desktop%202.jpg",
     "w": 600,
@@ -37,7 +37,7 @@
   },
   {
    "asin": "B0DWT4D3BP",
-   "title": "30 ml Clear",
+   "title": "30 ml",
    "image": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/cf26c33be5f3fe5f73e5e491b8a6b9d12c857558/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Desktop%203.jpg",
     "w": 600,
@@ -53,7 +53,7 @@
   },
   {
    "asin": "B0HDNWJ34V",
-   "title": "50 ml Amber",
+   "title": "50 ml",
    "image": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/cf26c33be5f3fe5f73e5e491b8a6b9d12c857558/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Desktop%204.jpg",
     "w": 600,
@@ -69,7 +69,7 @@
   },
   {
    "asin": "B0HDP34B5C",
-   "title": "100 ml Amber",
+   "title": "100 ml",
    "image": {
     "url": "https://raw.githubusercontent.com/ECOM-ASSISTANCE/ea-listing-images/cf26c33be5f3fe5f73e5e491b8a6b9d12c857558/img/vow-aplus-dropper/VOW%20Glass%20Dropper%20Bottle%20Empty%20Refillable%20Serum%20Hair%20Oil%20Essential%20Oil%20Bottle%20Amber%20Blue%20Clear%2010ml%20to%20100ml%20Comparison%20Chart%20Desktop%205.jpg",
     "w": 600,
@@ -86,7 +86,7 @@
  ],
  "rows": [
   {
-   "name": "Glass colour",
+   "name": "Shown in",
    "values": [
     "Clear",
     "Blue",
@@ -115,28 +115,6 @@
     "Essential oil blends",
     "Hair oil, body oil",
     "Hair oil, refills"
-   ],
-   "type": "input-field"
-  },
-  {
-   "name": "Material",
-   "values": [
-    "Thick glass",
-    "Thick glass",
-    "Thick glass",
-    "Thick glass",
-    "Refills, big batches"
-   ],
-   "type": "input-field"
-  },
-  {
-   "name": "Closure",
-   "values": [
-    "Glass dropper",
-    "Glass dropper",
-    "Glass dropper",
-    "Glass dropper",
-    "Glass dropper"
    ],
    "type": "input-field"
   },
