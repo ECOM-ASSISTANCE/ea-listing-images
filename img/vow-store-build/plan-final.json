@@ -1,0 +1,799 @@
+{
+ "seller": "SHRI GAJANAN ENTERPRISE",
+ "store": "VOW!",
+ "country": "IN",
+ "language": "en_IN",
+ "logo": "VOW logo.png",
+ "pages": [
+  {
+   "key": "home",
+   "title": "Home",
+   "description": "VOW empty bottles for home and small brands: glass droppers, sprays, pumps and roll-ons, and clear plastic travel bottles, 8 ml to 200 ml.",
+   "sections": [
+    [
+     {
+      "type": "recommended",
+      "size": "full"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Glass and Plastic Bottles Dropper Spray Pump Roll On 8 ml to 200 ml 1.jpg",
+      "alt": "Find your bottle. In glass and plastic, 8 ml to 200 ml",
+      "phone": "VOW Glass and Plastic Bottles Dropper Spray Pump Roll On 8 ml to 200 ml 2.jpg"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "large",
+      "image": "VOW Glass Dropper Bottles with Pipette 10 ml to 100 ml 3.jpg",
+      "alt": "Drop it. Glass droppers, 10 ml to 100 ml",
+      "link": "droppers"
+     },
+     {
+      "type": "image",
+      "size": "small",
+      "image": "VOW Amber Glass Dropper Bottles Empty Refillable 4.jpg",
+      "alt": "Amber glass droppers",
+      "link": "amber"
+     },
+     {
+      "type": "image",
+      "size": "small",
+      "image": "VOW Blue Glass Dropper Bottles Empty Refillable 5.jpg",
+      "alt": "Blue glass droppers",
+      "link": "blue"
+     },
+     {
+      "type": "image",
+      "size": "small",
+      "image": "VOW Clear Glass Dropper Bottles Empty Refillable 6.jpg",
+      "alt": "Clear glass droppers",
+      "link": "clear"
+     },
+     {
+      "type": "image",
+      "size": "small",
+      "image": "VOW Euro Dropper Glass Bottles for Drop by Drop Use 7.jpg",
+      "alt": "Euro droppers",
+      "link": "euro"
+     }
+    ],
+    [
+     {
+      "type": "video",
+      "size": "full",
+      "video": "VOW Brand Film.mp4",
+      "cover": "VOW Empty Glass Bottles Brand Film 8.jpg",
+      "alt": "The VOW film"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "medium",
+      "image": "VOW Glass Spray Bottles Fine Mist Sprayer 9.jpg",
+      "alt": "Mist it. Glass sprays",
+      "link": "sprays"
+     },
+     {
+      "type": "image",
+      "size": "small",
+      "image": "VOW Glass Serum Pump Bottles Lotion Dispenser 10.jpg",
+      "alt": "Press it. Glass pumps",
+      "link": "pumps"
+     },
+     {
+      "type": "image",
+      "size": "small",
+      "image": "VOW Glass Roll On Bottles Steel Roller Gold Cap 11.jpg",
+      "alt": "Roll it. Glass roll-ons",
+      "link": "rollons"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "small",
+      "image": "VOW Flip Cap Travel Bottles Clear Plastic 12.jpg",
+      "alt": "Flip it. Flip cap bottles",
+      "link": "plastic"
+     },
+     {
+      "type": "image",
+      "size": "small",
+      "image": "VOW Trigger Spray Bottle 200 ml Clear Plastic with Lock 13.jpg",
+      "alt": "Spray it. Trigger sprays",
+      "link": "plastic"
+     },
+     {
+      "type": "image",
+      "size": "medium",
+      "image": "VOW Travel Bottles Clear Plastic 30 ml to 100 ml 14.jpg",
+      "alt": "Pack it. Travel bottles, 30 ml to 100 ml",
+      "link": "plastic"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Quality Checked Glass and Plastic Bottles Many Sizes and Packs 15.jpg",
+      "alt": "Quality checked. Many sizes and packs. Quality material. Safe for what you store",
+      "phone": "VOW Quality Checked Glass and Plastic Bottles Many Sizes and Packs 16.jpg",
+      "ai": false
+     }
+    ],
+    [
+     {
+      "type": "shoppable",
+      "size": "full",
+      "image": "VOW Dropper Spray Roll On and Flip Cap Bottles Range 57.jpg",
+      "alt": "Tap a bottle. See its sizes, packs and price",
+      "points": [
+       {
+        "asin": "B0DY83WMB7",
+        "x": 36.2,
+        "y": 75.2
+       },
+       {
+        "asin": "B0DYKWYPTX",
+        "x": 49.7,
+        "y": 82.4
+       },
+       {
+        "asin": "B0F9V2PL3W",
+        "x": 61.3,
+        "y": 79.3
+       },
+       {
+        "asin": "B0F2MZY4NK",
+        "x": 71.5,
+        "y": 81.9
+       },
+       {
+        "asin": "B0HJHD84LP",
+        "x": 81.2,
+        "y": 76.7
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "medium",
+      "image": "VOW Glass Bottles Bulk Packs of 3 to 24 for Home and Small Business 19.jpg",
+      "alt": "Need 3? Need 24? Packs for home and small brands"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0DY83WMB7"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0F1D82JJD"
+     }
+    ],
+    [
+     {
+      "type": "bestseller",
+      "size": "full"
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg"
+  },
+  {
+   "key": "droppers",
+   "title": "Droppers",
+   "description": "VOW glass dropper bottles in amber, blue and clear, in many sizes and packs.",
+   "sections": [
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Glass Dropper Bottles Amber Blue Clear 21.jpg",
+      "alt": "Glass droppers. Amber, blue and clear, from 10 ml",
+      "phone": "VOW Glass Dropper Bottles Amber Blue Clear 22.jpg"
+     }
+    ],
+    [
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HDP428TC"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0F18SRYPK"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0F74NN1SP"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0F74N2KTB"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Glass Dropper Bottles 10 ml 15 ml 30 ml 50 ml 100 ml Sizes 23.jpg",
+      "alt": "Find your size",
+      "phone": "VOW Glass Dropper Bottles 10 ml 15 ml 30 ml 50 ml 100 ml Sizes 24.jpg"
+     }
+    ],
+    [
+     {
+      "type": "grid",
+      "size": "full",
+      "find": {
+       "opened_before": "2026-10-01",
+       "sku_not": [
+        "PLS "
+       ],
+       "all": [
+        "dropper"
+       ],
+       "not": [
+        "euro",
+        "plastic"
+       ]
+      },
+      "except": [
+       "B0HDP428TC",
+       "B0F18SRYPK",
+       "B0F74NN1SP",
+       "B0F74N2KTB"
+      ]
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg"
+  },
+  {
+   "key": "amber",
+   "title": "Amber",
+   "description": "VOW amber glass dropper bottles, 10 ml to 100 ml, in many packs.",
+   "sections": [
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Amber Glass Dropper Bottles 10 ml to 100 ml 25.jpg",
+      "alt": "Amber droppers, 10 ml to 100 ml",
+      "phone": "VOW Amber Glass Dropper Bottles 10 ml to 100 ml 26.jpg"
+     }
+    ],
+    [
+     {
+      "type": "grid",
+      "size": "full",
+      "find": {
+       "opened_before": "2026-10-01",
+       "sku_not": [
+        "PLS "
+       ],
+       "all": [
+        "dropper",
+        "amber"
+       ],
+       "not": [
+        "euro",
+        "plastic"
+       ]
+      },
+      "except": []
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg",
+   "parent": "droppers"
+  },
+  {
+   "key": "blue",
+   "title": "Blue",
+   "description": "VOW blue glass dropper bottles, 10 ml to 30 ml, in many packs.",
+   "sections": [
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Cobalt Blue Glass Dropper Bottles 10 ml to 30 ml 27.jpg",
+      "alt": "Blue droppers, 10 ml to 30 ml",
+      "phone": "VOW Cobalt Blue Glass Dropper Bottles 10 ml to 30 ml 28.jpg"
+     }
+    ],
+    [
+     {
+      "type": "grid",
+      "size": "full",
+      "find": {
+       "opened_before": "2026-10-01",
+       "sku_not": [
+        "PLS "
+       ],
+       "all": [
+        "dropper",
+        "blue"
+       ],
+       "not": [
+        "euro",
+        "plastic"
+       ]
+      },
+      "except": []
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg",
+   "parent": "droppers"
+  },
+  {
+   "key": "clear",
+   "title": "Clear",
+   "description": "VOW clear glass dropper bottles, 10 ml to 30 ml, in many packs.",
+   "sections": [
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Transparent Clear Glass Dropper Bottles 10 ml to 30 ml 29.jpg",
+      "alt": "Clear droppers, 10 ml to 30 ml",
+      "phone": "VOW Transparent Clear Glass Dropper Bottles 10 ml to 30 ml 30.jpg"
+     }
+    ],
+    [
+     {
+      "type": "grid",
+      "size": "full",
+      "find": {
+       "opened_before": "2026-10-01",
+       "sku_not": [
+        "PLS "
+       ],
+       "all": [
+        "dropper",
+        "clear"
+       ],
+       "not": [
+        "euro",
+        "plastic"
+       ]
+      },
+      "except": []
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg",
+   "parent": "droppers"
+  },
+  {
+   "key": "euro",
+   "title": "Euro droppers",
+   "description": "VOW Euro dropper bottles in amber, blue and clear glass.",
+   "sections": [
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Euro Dropper Bottles Amber Blue Clear Glass 31.jpg",
+      "alt": "Euro droppers",
+      "phone": "VOW Euro Dropper Bottles Amber Blue Clear Glass 32.jpg"
+     }
+    ],
+    [
+     {
+      "type": "grid",
+      "size": "full",
+      "find": {
+       "opened_before": "2026-10-01",
+       "sku_not": [
+        "PLS "
+       ],
+       "all": [
+        "euro dropper"
+       ]
+      },
+      "except": []
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg",
+   "parent": "droppers"
+  },
+  {
+   "key": "sprays",
+   "title": "Sprays",
+   "description": "VOW fine mist spray bottles in glass and tough clear plastic, from 8 ml.",
+   "sections": [
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Fine Mist Spray Bottles Glass and Plastic 33.jpg",
+      "alt": "Sprays. Glass and plastic, from 8 ml",
+      "phone": "VOW Fine Mist Spray Bottles Glass and Plastic 34.jpg"
+     }
+    ],
+    [
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HDP8J2P6"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0FC2DFQH8"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0FC2DGL9R"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0FC2FVFV4"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Glass Spray Bottles 10 ml to 100 ml Sizes 35.jpg",
+      "alt": "Find your size, glass sprays",
+      "phone": "VOW Glass Spray Bottles 10 ml to 100 ml Sizes 36.jpg"
+     }
+    ],
+    [
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0F91RXGKK"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0FC2FTZR4"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0FC2CVJP1"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0F2T9NYCQ"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Plastic Fine Mist Spray Bottles 30 ml 50 ml 100 ml 37.jpg",
+      "alt": "Find your size, plastic mist sprays",
+      "phone": "VOW Plastic Fine Mist Spray Bottles 30 ml 50 ml 100 ml 38.jpg"
+     }
+    ],
+    [
+     {
+      "type": "grid",
+      "size": "full",
+      "find": {
+       "opened_before": "2026-10-01",
+       "sku_not": [
+        "PLS "
+       ],
+       "all": [
+        "spray"
+       ],
+       "not": [
+        "pump"
+       ]
+      },
+      "except": [
+       "B0HDP8J2P6",
+       "B0FC2DFQH8",
+       "B0FC2DGL9R",
+       "B0FC2FVFV4"
+      ]
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg"
+  },
+  {
+   "key": "pumps",
+   "title": "Pumps",
+   "description": "VOW glass serum and lotion pump bottles in amber, blue and clear, 10 ml to 100 ml.",
+   "sections": [
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Glass Pump Bottles for Serum and Lotion 39.jpg",
+      "alt": "Glass pumps",
+      "phone": "VOW Glass Pump Bottles for Serum and Lotion 40.jpg"
+     }
+    ],
+    [
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HDP9DDC3"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0FC69GPTR"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0FC69R9C1"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0FC6BRWDF"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Glass Pump Bottles 10 ml to 100 ml Sizes 41.jpg",
+      "alt": "Find your size, glass pumps",
+      "phone": "VOW Glass Pump Bottles 10 ml to 100 ml Sizes 42.jpg"
+     }
+    ],
+    [
+     {
+      "type": "grid",
+      "size": "full",
+      "find": {
+       "opened_before": "2026-10-01",
+       "sku_not": [
+        "PLS "
+       ],
+       "all": [
+        "pump bottle"
+       ]
+      },
+      "except": [
+       "B0HDP9DDC3",
+       "B0FC69GPTR",
+       "B0FC69R9C1",
+       "B0FC6BRWDF"
+      ]
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg"
+  },
+  {
+   "key": "rollons",
+   "title": "Roll-ons",
+   "description": "VOW clear glass roll-on bottles with steel roller and gold cap, 8 ml and 10 ml.",
+   "sections": [
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Roll On Bottles Clear Glass Refillable 43.jpg",
+      "alt": "Glass roll-ons",
+      "phone": "VOW Roll On Bottles Clear Glass Refillable 44.jpg"
+     }
+    ],
+    [
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0F91S7L8L"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0F2T6TV8Y"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0F92XTWQN"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0F2MZY4NK"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Glass Roll On Bottles 8 ml and 10 ml 45.jpg",
+      "alt": "Find your size, glass roll-ons",
+      "phone": "VOW Glass Roll On Bottles 8 ml and 10 ml 46.jpg"
+     }
+    ],
+    [
+     {
+      "type": "grid",
+      "size": "full",
+      "find": {
+       "opened_before": "2026-10-01",
+       "sku_not": [
+        "PLS "
+       ],
+       "all": [
+        "roll"
+       ]
+      },
+      "except": [
+       "B0F91S7L8L",
+       "B0F2T6TV8Y",
+       "B0F92XTWQN",
+       "B0F2MZY4NK"
+      ]
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg"
+  },
+  {
+   "key": "plastic",
+   "title": "Plastic and travel",
+   "description": "VOW clear plastic flip cap, mist and trigger spray bottles for travel and home, 30 ml to 200 ml.",
+   "sections": [
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Plastic Travel Bottles Leak Proof Refillable 47.jpg",
+      "alt": "Plastic and travel",
+      "phone": "VOW Plastic Travel Bottles Leak Proof Refillable 48.jpg"
+     }
+    ],
+    [
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HJHH7ZGX"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HJHJQTZH"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HJH38DJ4"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HJHDWGTX"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Flip Cap Plastic Bottles 30 ml 50 ml 100 ml 49.jpg",
+      "alt": "Find your size, flip cap bottles",
+      "phone": "VOW Flip Cap Plastic Bottles 30 ml 50 ml 100 ml 50.jpg"
+     }
+    ],
+    [
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HJH71XVF"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HJHD84LP"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HJHL7D6Z"
+     },
+     {
+      "type": "product",
+      "size": "small",
+      "asin": "B0HJHK1G3Z"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Plastic Fine Mist Spray Bottles 30 ml 50 ml 100 ml 37.jpg",
+      "alt": "Find your size, plastic mist sprays",
+      "phone": "VOW Plastic Fine Mist Spray Bottles 30 ml 50 ml 100 ml 38.jpg"
+     }
+    ],
+    [
+     {
+      "type": "grid",
+      "size": "full",
+      "find": {
+       "opened_before": "2026-10-01",
+       "sku_not": [
+        "PLS "
+       ],
+       "all": [
+        "spray",
+        "plastic"
+       ]
+      },
+      "except": []
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg"
+  },
+  {
+   "key": "about",
+   "title": "About VOW",
+   "description": "Why buyers trust VOW bottles: thick glass, tight seal and quality material.",
+   "sections": [
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Reusable Glass Bottles Amber Blue Clear 51.jpg",
+      "alt": "Bottles you can trust",
+      "phone": "VOW Reusable Glass Bottles Amber Blue Clear 52.jpg"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "large",
+      "image": "VOW Thick Glass Bottle Close Up 53.jpg",
+      "alt": "Thick glass",
+      "phone": "VOW Thick Glass Bottle Close Up 54.jpg"
+     },
+     {
+      "type": "image",
+      "size": "large",
+      "image": "VOW Tight Seal Dropper Bottle Close Up 55.jpg",
+      "alt": "Tight seal",
+      "phone": "VOW Tight Seal Dropper Bottle Close Up 56.jpg"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "size": "full",
+      "image": "VOW Quality Checked Glass and Plastic Bottles Many Sizes and Packs 15.jpg",
+      "alt": "Quality checked. Many sizes and packs. Quality material. Safe for what you store",
+      "phone": "VOW Quality Checked Glass and Plastic Bottles Many Sizes and Packs 16.jpg",
+      "ai": false
+     }
+    ]
+   ],
+   "hero": "VOW Empty Glass and Plastic Bottles for Essential Oils Serums Perfume and Travel 20.jpg"
+  }
+ ],
+ "store_old": "VOW",
+ "clear_home": true
+}
